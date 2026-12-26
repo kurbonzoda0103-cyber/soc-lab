@@ -14,3 +14,4 @@
 Узнать IP сайта               nslookup example.com
 Очистить память DNS           ipconfig /flushdns
 Скачать страницу              curl http://example.com
+Какой у меня публичный IP?    curl https://api.ipify.org
