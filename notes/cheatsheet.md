@@ -15,3 +15,4 @@
 Очистить память DNS           ipconfig /flushdns
 Скачать страницу              curl http://example.com
 Какой у меня публичный IP?    curl https://api.ipify.org
+Филтьр Wireshark показать SYN    tcp.flags.syn==1 && tcp.flags.ack==0
